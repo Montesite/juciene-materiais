@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 400">
+  <rect x="0" y="0" width="400" height="400" rx="90" fill="#0A3D7A"/>
+  <path d="M200 56 L320 152 L80 152 Z" fill="#F2810C"/>
+  <rect x="80" y="152" width="240" height="14" fill="#FFC736"/>
+  <text x="200" y="288" font-family="DejaVu Sans" font-weight="bold" font-size="140" fill="#FFFFFF" text-anchor="middle">JM</text>
+  <rect x="118" y="322" width="164" height="12" rx="6" fill="#FFC736"/>
+
+  <text x="440" y="200" font-family="DejaVu Sans" font-weight="bold" font-size="92" fill="#0A3D7A">JUCIENE</text>
+  <text x="440" y="270" font-family="DejaVu Sans" font-weight="bold" font-size="40" letter-spacing="2" fill="#F2810C">MATERIAIS DE CONSTRUÇÃO</text>
+</svg>
